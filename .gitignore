@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tgz
+menu.json
+.env
+.env.*
+!.env.example
