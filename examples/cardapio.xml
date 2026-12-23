@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cardapio>
+  <restaurante>
+    <nome>Pizzaria Forno Alto</nome>
+  </restaurante>
+  <categoria>
+    <nome>Pizzas Salgadas</nome>
+    <item>
+      <nome>Pizza Margherita</nome>
+      <descricao>Molho de tomate, mussarela e manjericão fresco</descricao>
+      <variacoes>
+        <variacao><nome>Pequena</nome><preco>39,90</preco></variacao>
+        <variacao><nome>Grande</nome><preco>59,90</preco></variacao>
+      </variacoes>
+    </item>
+    <item>
+      <nome>Pizza Calabresa</nome>
+      <descricao>Calabresa fatiada, cebola e mussarela</descricao>
+      <preco>49.90</preco>
+      <complementos nome="Borda" min="0" max="1">
+        <complemento><nome>Catupiry</nome><preco>8,00</preco></complemento>
+        <complemento><nome>Cheddar</nome><preco>9,00</preco></complemento>
+      </complementos>
+    </item>
+  </categoria>
+  <categoria>
+    <nome>Pizzas Doces</nome>
+    <item>
+      <nome>Pizza de Chocolate</nome>
+      <descricao>Chocolate ao leite e morangos</descricao>
+      <preco>R$ 44,90</preco>
+    </item>
+  </categoria>
+  <categoria>
+    <nome>Bebidas</nome>
+    <item>
+      <nome>Refrigerante Lata</nome>
+      <descricao>350 ml, sabores variados</descricao>
+      <preco>6,00</preco>
+    </item>
+    <item>
+      <nome>Suco de Laranja</nome>
+      <descricao>Natural, 500 ml</descricao>
+      <preco>12,00</preco>
+    </item>
+  </categoria>
+</cardapio>
