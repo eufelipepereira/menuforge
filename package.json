@@ -1,0 +1,54 @@
+{
+  "author": "Felipe Pereira",
+  "bin": {
+    "menuforge": "./dist/cli.js"
+  },
+  "description": "Turn any menu — PDF, photo or XML — into clean JSON.",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./schema": "./schema/menu.schema.json"
+  },
+  "files": [
+    "dist",
+    "schema",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "menu",
+    "restaurant",
+    "delivery",
+    "json",
+    "pdf",
+    "ocr",
+    "ai",
+    "whatsapp-commerce",
+    "pt-br"
+  ],
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "name": "menuforge",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eufelipepereira/menuforge.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/cli.js demo",
+    "test": "npm run build && node --test \"tests/*.test.mjs\""
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "0.1.0"
+}
